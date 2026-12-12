@@ -1,0 +1,13 @@
+{
+  "name": "coffee-lab02",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.3",
+    "typescript": "~6.0"
+  }
+}
