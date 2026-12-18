@@ -1,0 +1,16 @@
+### 1. GET แสดงรายการกาแฟทั้งหมด
+GET http://localhost:3000/api/coffees
+
+### 2. GET ค้นหาเมนูที่ไม่มีอยู่
+GET http://localhost:3000/api/coffees/999
+
+### 3. POST เพิ่มเมนูกาแฟใหม่
+POST http://localhost:3000/api/coffees
+Content-Type: application/json
+
+{
+  "name": "Mocha",
+  "price": 75,
+  "type": "hot",
+  "available": true
+}
