@@ -14,3 +14,10 @@ Content-Type: application/json
   "type": "hot",
   "available": true
 }
+### Update coffee availability
+PATCH http://localhost:3000/api/coffees/1
+Content-Type: application/json
+
+{
+  "available": false
+}
